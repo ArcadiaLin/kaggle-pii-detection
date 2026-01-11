@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Environments
+.venv/
+venv/
+env/
+
+# Data & outputs
+data/
+models/
+logs/
+tensorboard_logs/
+wandb/
+
+# Artifacts
+*.log
+*.safetensors
+*.bin
+*.pt
+*.pth
+ensemble_eval_results.json
+ensemble_results.json
+*_predictions.csv
+
+# OS
+.DS_Store
+Thumbs.db
